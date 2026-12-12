@@ -1,18 +1,17 @@
 ## Carlboms Data AB
 
-Systemintegration och industriell IT/OT för tillverkningsindustrin. Baserat i Lund, uppdrag i
-hela Sverige. **[carlbomsdata.se](https://carlbomsdata.se)** · hello@carlbomsdata.se
+Industriell automation, mjukvaruutveckling och systemintegration för tillverkningsindustrin.
+Baserat i Lund, uppdrag i hela Sverige. **[carlbomsdata.se](https://carlbomsdata.se)** ·
+hello@carlbomsdata.se
 
-Jag hjälper tillverkningsföretag att få IT och automation att fungera tillsammans:
-
-- [MES/ERP-integration](https://carlbomsdata.se/tjanster/mes-erp-integration/)
-- [Automation och PLC i CODESYS](https://carlbomsdata.se/tjanster/codesys-programmering/), inklusive CAN/J1939
+- [Automation och PLC i CODESYS](https://carlbomsdata.se/tjanster/codesys-programmering/), inklusive CAN/J1939 för mobila maskiner
 - [HMI, SCADA och övervakning](https://carlbomsdata.se/tjanster/scada-hmi/)
-- [Specialutvecklade verktyg](https://carlbomsdata.se/tjanster/specialutvecklade-verktyg/) i C#/.NET, Python, JavaScript och SQL
-- [Nätverk och säker fjärråtkomst](https://carlbomsdata.se/tjanster/natverk-fjarratkomst/)
-- [Felsökning och optimering](https://carlbomsdata.se/tjanster/felsokning-optimering/)
-- [Modernisering och virtualisering av äldre industridatorer](https://carlbomsdata.se/tjanster/modernisering-industrisystem/)
+- [MES/ERP-integration](https://carlbomsdata.se/tjanster/mes-erp-integration/): maskiner, produktionssystem och affärssystem
+- [Specialutvecklad programvara](https://carlbomsdata.se/tjanster/specialutvecklade-verktyg/) i C#/.NET, Python, JavaScript och SQL
+- [Felsökning och optimering av industriella system](https://carlbomsdata.se/tjanster/felsokning-optimering/)
 - [Industriell etikettutskrift](https://carlbomsdata.se/tjanster/industriell-etikettutskrift/)
+- [Modernisering och virtualisering av äldre industridatorer](https://carlbomsdata.se/tjanster/modernisering-industrisystem/)
+- [Säker fjärråtkomst till maskiner](https://carlbomsdata.se/tjanster/natverk-fjarratkomst/)
 
 ### Öppna verktyg
 
@@ -30,6 +29,6 @@ Fler verktyg finns på [carlbomsdata.se/tools](https://carlbomsdata.se/tools).
 
 ---
 
-*In English:* Carlboms Data AB, Lund, Sweden, connects production systems, ERP, machines and
-databases for manufacturers, programs and troubleshoots CODESYS control systems, and builds
-the tools that cannot be bought off the shelf. [carlbomsdata.se](https://carlbomsdata.se)
+*In English:* Carlboms Data AB, Lund, Sweden, specialises in industrial automation, software
+development and system integration for manufacturers: CODESYS control systems, HMI and
+monitoring, and connecting machines with production and business systems. [carlbomsdata.se](https://carlbomsdata.se)
